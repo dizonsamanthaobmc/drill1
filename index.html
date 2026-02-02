@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Average Finder</title>
+    
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #FFF8F1;
+            align-items: center;
+        }
+        .container {
+            width: 350px;
+            margin: 60px auto;
+            background: #FFF3C7;
+            padding: 25px;
+            border-radius: 20px;
+            border: #FADADD;
+            align-items: center;
+ 
+        }
+        h2 {
+            text-align: center;
+            color: #5A3E36;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px 0;
+            text-align: center;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #F4A7B9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            
+        }
+        .output {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Simple Average Finder</h2>
+        <input type="number" id="num1" placeholder="Input Score">
+        <input type="number" id="num2" placeholder="Input Score">
+        <button type="button" py-click="average">Compute</button>
+        <div class="output">
+            <p id="average"></p>
+            <p id="result"></p>
+        </div>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
